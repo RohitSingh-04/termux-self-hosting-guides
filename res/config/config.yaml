@@ -1,0 +1,32 @@
+# ==============================================================================
+# MuxPilot Configuration File (config.yaml)
+# Path: /data/data/com.termux/files/home/termux-utils/config.yaml
+# ==============================================================================
+#
+# SCHEMA DEFINITION:
+# Each script utility entry is defined as a YAML list item (- ...) with 4 keys:
+#
+#   1. utility name     : String  - Subfolder name inside ~/termux-utils/
+#   2. script           : String  - Executable script filename (e.g. script.sh)
+#   3. boot_persistent  : Boolean - Set to 'true' to run automatically on boot
+#   4. logs             : String  - Path to the log file
+#
+# EXAMPLE CONFIGURATION (Uncomment and edit to add multiple apps):
+#
+# - utility name: "App1"
+#   script: "script.sh"
+#   boot_persistent: true
+#   logs: "/data/data/com.termux/files/home/logs/app1.log"
+#
+# - utility name: "App2"
+#   script: "scriptxy.sh"
+#   boot_persistent: false
+#   logs: "logs/app2.log"
+#
+# ==============================================================================
+
+- utility name: Musivan
+  script: script.sh
+  boot_persistent: true
+  logs: /data/data/com.termux/files/home/logs/musivan.log
+
